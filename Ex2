@@ -1,0 +1,14 @@
+echo "DevOps Experiment No. 2  
+Name: Nalin  
+Reg No: MCA-XXX  
+Course Code: 24MCA043  
+
+Steps Completed:  
+1. Cloned the repository  
+2. Created a branch  
+3. Added changes  
+4. Pushed changes to GitHub  
+5. Opened a Pull Request  
+6. Synced changes  
+
+Conclusion: Git + GitHub help in collaboration and version control." >> assignment.txt
